@@ -1,0 +1,10 @@
+# Ferramentas baixadas pelo 1_instalar_ambiente.bat (Godot, JDK, Android SDK) — ~3 GB
+ambiente/
+# APKs gerados e logs do celular
+build/
+# Cópias versionadas locais (o histórico oficial fica no Git, com tags)
+versoes/*
+!versoes/README.md
+# NUNCA subir keystores (debug ou release) para o GitHub
+*.keystore
+*.jks

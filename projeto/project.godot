@@ -1,0 +1,45 @@
+; Arquivo de configuração do projeto Godot — Operação Sertão.
+; Pode ser editado pelo editor (Projeto > Configurações do Projeto).
+
+config_version=5
+
+[application]
+
+config/name="Operação Sertão"
+config/description="Tiro tático multiplayer para Android (nome de trabalho)."
+config/version="0.0.1"
+run/main_scene="res://cenas/principal/boot.tscn"
+config/features=PackedStringArray("4.8", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Config="*res://scripts/nucleo/config.gd"
+Eventos="*res://scripts/nucleo/eventos.gd"
+Rede="*res://scripts/nucleo/rede.gd"
+GameState="*res://scripts/nucleo/game_state.gd"
+Dados="*res://scripts/nucleo/dados.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+window/vsync/vsync_mode=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[internationalization]
+
+locale/fallback="pt_BR"
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=1

@@ -1,0 +1,10 @@
+# Scripts do Windows ficam com quebra de linha CRLF e não são convertidos pelo Git
+*.bat -text
+*.ps1 -text
+# Normaliza o resto como texto com LF
+*.gd text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.godot text eol=lf
+*.cfg text eol=lf
+*.md text eol=lf
