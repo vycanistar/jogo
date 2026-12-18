@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/armas/weapon_data.gd" id="1_wd"]
+
+[resource]
+script = ExtResource("1_wd")
+id = "sr90_gaviao"
+display_name = "SR-90 Gavião"
+category = "sniper"
+damage = 115.0
+effective_range = 150.0
+falloff = 0.0
+fire_mode = 2
+rpm = 45.0
+mag_size = 5
+reserve_mags = 4
+reload_time = 3.5
+reload_time_empty = 4.2
+draw_time = 0.7
+hitscan_range = 0.0
+muzzle_velocity = 850.0
+recoil_pattern = PackedVector2Array(5.00, 0.35)
+recoil_recovery = 12.0
+spread_hip = 6.0
+spread_ads = 0.0
+spread_per_shot = 0.0
+spread_recovery = 3.0
+ads_fov_multiplier = 0.25
+ads_time = 0.35
+has_scope = true
+model_size = Vector3(0.05, 0.1, 0.8)
+model_color = Color(0.25, 0.3, 0.2, 1)
+sound_kind = "sniper"

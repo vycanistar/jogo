@@ -2,7 +2,7 @@ extends Node
 ## GameState — estado da partida atual (modo, placar, tempo, times).
 ## Na Fase 0 guarda apenas a versão e valores vazios; cresce nas próximas fases.
 
-const GAME_VERSION := "0.0.1"
+const GAME_VERSION := "0.1.0"
 
 enum Team { NONE = -1, VOLANTES = 0, CANGACEIROS = 1 }
 

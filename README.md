@@ -1,7 +1,7 @@
 # Operação Sertão (nome de trabalho)
 
 Tiro tático multiplayer em primeira pessoa para Android — Godot 4.8 + GDScript.
-Versão atual: **v0.0.1 — Fase 0 (ambiente e "Olá, Samsung")**.
+Versão atual: **v0.1.0 — Fase 1 (jogador e tiro offline)**. Guia de teste: [docs/FASE1_TESTE.md](docs/FASE1_TESTE.md)
 
 ## Começo rápido (Windows)
 1. Clonar/extrair este repositório em `C:\JogoTiro` → ver [docs/FASE0_INSTALACAO.md](docs/FASE0_INSTALACAO.md)

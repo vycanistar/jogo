@@ -7,8 +7,8 @@ config_version=5
 
 config/name="Operação Sertão"
 config/description="Tiro tático multiplayer para Android (nome de trabalho)."
-config/version="0.0.1"
-run/main_scene="res://cenas/principal/boot.tscn"
+config/version="0.1.0"
+run/main_scene="res://cenas/principal/menu.tscn"
 config/features=PackedStringArray("4.8", "Mobile")
 config/icon="res://icon.svg"
 
@@ -19,6 +19,7 @@ Eventos="*res://scripts/nucleo/eventos.gd"
 Rede="*res://scripts/nucleo/rede.gd"
 GameState="*res://scripts/nucleo/game_state.gd"
 Dados="*res://scripts/nucleo/dados.gd"
+Audio="*res://scripts/nucleo/audio.gd"
 
 [display]
 
@@ -31,7 +32,7 @@ window/vsync/vsync_mode=1
 
 [input_devices]
 
-pointing/emulate_touch_from_mouse=true
+pointing/emulate_touch_from_mouse=false
 
 [internationalization]
 

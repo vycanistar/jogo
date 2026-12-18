@@ -1,5 +1,5 @@
 extends SceneTree
-## Teste de fumaça (smoke test): abre a cena de boot, roda alguns quadros e sai.
+## Teste de fumaça (smoke test): abre a menu, roda alguns quadros e sai.
 ## Rodar: ferramentas\rodar_testes.bat  (ou godot --headless --path projeto -s res://testes/teste_fumaca.gd)
 ## Código de saída 0 = passou; 1 = falhou.
 
@@ -9,9 +9,9 @@ var _failed := false
 
 
 func _initialize() -> void:
-	var scene: PackedScene = load("res://cenas/principal/boot.tscn")
+	var scene: PackedScene = load("res://cenas/principal/menu.tscn")
 	if scene == null:
-		_fail("Não carregou cenas/principal/boot.tscn")
+		_fail("Não carregou cenas/principal/menu.tscn")
 		return
 	root.add_child(scene.instantiate())
 
@@ -24,13 +24,13 @@ func _process(_delta: float) -> bool:
 		return false
 	_check_autoloads()
 	if not _failed:
-		print("[Teste] PASSOU: cena de boot rodou %d quadros e os 5 autoloads existem." % _frames)
+		print("[Teste] PASSOU: menu rodou %d quadros e os 6 autoloads existem." % _frames)
 		quit(0)
 	return true
 
 
 func _check_autoloads() -> void:
-	for autoload_name in ["Config", "Eventos", "Rede", "GameState", "Dados"]:
+	for autoload_name in ["Config", "Eventos", "Rede", "GameState", "Dados", "Audio"]:
 		if root.get_node_or_null(autoload_name) == null:
 			_fail("Autoload ausente: %s" % autoload_name)
 			return

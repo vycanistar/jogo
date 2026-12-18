@@ -9,8 +9,9 @@ const DEFAULTS := {
 	"video": {
 		"preset": "medio",       # baixo / medio / alto / personalizado
 		"fps_limit": 60,
-		"fov": 80.0,
-		"show_fps": false,
+		"fov": 80.0,             # 65 a 100 graus
+		"show_fps": true,
+		"head_bob": true,        # balanço da câmera ao andar (desligar se der enjoo)
 	},
 	"audio": {
 		"master": 1.0,
@@ -19,9 +20,13 @@ const DEFAULTS := {
 		"voices": 1.0,
 	},
 	"controles": {
-		"sensitivity": 1.0,
-		"gyroscope": "desligado",  # desligado / so_mirando / sempre
+		"sensitivity": 1.0,          # câmera normal (sem mirar)
+		"sensitivity_ads": 1.0,      # mira de ferro / ponto (o zoom já é compensado)
+		"sensitivity_scope": 1.0,    # lunetas (2x, 4x, 8x)
+		"gyroscope": "desligado",    # desligado / so_mirando / sempre
+		"gyro_sensitivity": 1.0,
 		"vibration": true,
+		"left_fire_button": true,    # segundo botão de tiro no lado esquerdo
 	},
 }
 
@@ -29,6 +34,7 @@ var _file := ConfigFile.new()
 
 
 func _ready() -> void:
+	Controles.setup_actions()
 	load_config()
 
 

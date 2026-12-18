@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/armas/weapon_data.gd" id="1_wd"]
+
+[resource]
+script = ExtResource("1_wd")
+id = "p9_cangaco"
+display_name = "P9 Cangaço"
+category = "pistola"
+damage = 26.0
+effective_range = 25.0
+falloff = 0.3
+fire_mode = 0
+rpm = 400.0
+mag_size = 15
+reserve_mags = 4
+reload_time = 1.6
+reload_time_empty = 2.0
+draw_time = 0.35
+hitscan_range = 500.0
+muzzle_velocity = 375.0
+recoil_pattern = PackedVector2Array(1.40, 0.10, 1.50, -0.15, 1.60, 0.20, 1.60, -0.10, 1.70, 0.15)
+recoil_recovery = 10.0
+spread_hip = 1.6
+spread_ads = 0.25
+spread_per_shot = 0.35
+spread_recovery = 5.0
+ads_fov_multiplier = 0.85
+ads_time = 0.15
+has_scope = false
+model_size = Vector3(0.035, 0.1, 0.19)
+model_color = Color(0.12, 0.12, 0.13, 1)
+sound_kind = "pistola"
